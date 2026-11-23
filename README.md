@@ -28,6 +28,16 @@ Extras:
 
 Estructura: `src/services/giphy.ts` (llamada a la API), `src/hooks/` (busqueda y debounce), `src/components/` (grilla, tarjeta y modal), `src/pages/SearchPage.tsx`.
 
+## Capturas
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/capturas/01-inicio.png" width="220"><br>Inicio con sugerencias</td>
+    <td align="center"><img src="docs/capturas/02-resultados.png" width="220"><br>Busqueda "smile" con la API real (telefono)</td>
+    <td align="center"><img src="docs/capturas/03-detalle.png" width="220"><br>Detalle del GIF (telefono)</td>
+  </tr>
+</table>
+
 ## Configurar la API key
 
 1. En https://developers.giphy.com/dashboard/ -> **Create an App** -> elegir **API** (no SDK).
