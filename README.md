@@ -20,6 +20,22 @@ App en Ionic React + TypeScript + `@supabase/supabase-js`.
 
 Rutas (`src/routes/AppRoutes.tsx`): `/login`, `/register`, `/tasks`, `/tasks/new`, `/tasks/:id/edit` y `/profile`. Las privadas redirigen al login si no hay sesion.
 
+## Capturas
+
+Tomadas en el navegador con una cuenta y tareas de prueba (las mismas pantallas corren en el telefono).
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/capturas/01-login.png" width="220"><br>Login</td>
+    <td align="center"><img src="docs/capturas/02-lista-en-vivo.png" width="220"><br>Lista con el chip "En vivo" (Realtime)</td>
+    <td align="center"><img src="docs/capturas/03-nueva-tarea.png" width="220"><br>Nueva tarea</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/capturas/04-eliminar.png" width="220"><br>Eliminar deslizando, con confirmacion</td>
+    <td align="center"><img src="docs/capturas/05-perfil.png" width="220"><br>Perfil: foto con la camara y cerrar sesion</td>
+  </tr>
+</table>
+
 ## Configurar Supabase
 
 1. Crear el proyecto en https://supabase.com (Free plan, region **South America (Sao Paulo)**).
