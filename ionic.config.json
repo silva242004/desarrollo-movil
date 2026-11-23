@@ -1,0 +1,7 @@
+{
+  "name": "giphy-search",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}

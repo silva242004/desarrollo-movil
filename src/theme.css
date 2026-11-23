@@ -1,0 +1,71 @@
+:root {
+  --ion-color-primary: #6157ff;
+  --ion-color-primary-rgb: 97, 87, 255;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #554de0;
+  --ion-color-primary-tint: #7168ff;
+}
+
+.gif-grid {
+  columns: 2;
+  column-gap: 8px;
+}
+
+@media (min-width: 600px) {
+  .gif-grid {
+    columns: 3;
+  }
+}
+
+.gif-card {
+  display: block;
+  width: 100%;
+  margin: 0 0 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--ion-color-step-100, #eee);
+  break-inside: avoid;
+  cursor: pointer;
+}
+
+.gif-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gif-detail-img {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+  background: var(--ion-color-step-100, #eee);
+}
+
+.state-box {
+  text-align: center;
+  padding: 48px 16px;
+  color: var(--ion-color-medium);
+}
+
+.state-box ion-icon {
+  font-size: 56px;
+}
+
+.state-box h2 {
+  color: var(--ion-text-color);
+}
+
+.result-count {
+  margin: 0 0 12px;
+  font-size: 14px;
+}
+
+.attribution {
+  text-align: center;
+  font-size: 12px;
+  color: var(--ion-color-medium);
+}
