@@ -1,0 +1,7 @@
+{
+  "name": "mapas-tracking",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
