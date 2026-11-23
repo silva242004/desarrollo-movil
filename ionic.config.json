@@ -1,0 +1,7 @@
+{
+  "name": "supabase-tasks",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}

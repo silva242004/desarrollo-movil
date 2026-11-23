@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Tareas Supabase</string>
+    <string name="title_activity_main">Tareas Supabase</string>
+    <string name="package_name">co.edu.uao.supabasetasks</string>
+    <string name="custom_url_scheme">co.edu.uao.supabasetasks</string>
+</resources>
