@@ -56,11 +56,11 @@ async function ensurePermission(): Promise<LocationError | null> {
 
   const before = await Geolocation.checkPermissions();
   if (isGranted(before)) return null;
-  // Capacitor reporta 'denied' solo cuando Android ya no vuelve a mostrar el diálogo.
-  if (before.location === 'denied') return fail('denied-forever');
 
+  // Siempre se pide: un permiso "solo esta vez" vencido también se reporta como 'denied'.
   const after = await Geolocation.requestPermissions();
   if (isGranted(after)) return null;
+  // Tras pedirlo, 'denied' significa que Android ya no muestra el diálogo (bloqueado).
   return after.location === 'denied' ? fail('denied-forever') : fail('denied');
 }
 
