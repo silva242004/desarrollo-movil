@@ -1,0 +1,70 @@
+:root {
+  --uw-blue-deep: #0b3d91;
+  --uw-blue: #1e6fd9;
+  --uw-green: #1fa37a;
+  --uw-mint: #d9f4ea;
+  --uw-bg: #f4f8fb;
+  --uw-text: #0f1b2d;
+  --uw-muted: #5b6b80;
+  --uw-border: #dde6ef;
+  --uw-error: #d64545;
+  --uw-error-bg: #fdecec;
+  --uw-radius: 16px;
+  --uw-radius-sm: 12px;
+  --uw-shadow: 0 6px 20px rgba(11, 61, 145, 0.12);
+  --uw-shadow-lg: 0 12px 32px rgba(11, 61, 145, 0.2);
+  --uw-gradient: linear-gradient(150deg, #0b3d91 0%, #1e6fd9 50%, #1fa37a 100%);
+
+  --uw-cat-obstaculo: #e8833a;
+  --uw-cat-infraestructura: #7b4fd6;
+  --uw-cat-otro: #1fa37a;
+
+  --ion-font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ion-background-color: var(--uw-bg);
+  --ion-background-color-rgb: 244, 248, 251;
+  --ion-text-color: var(--uw-text);
+  --ion-text-color-rgb: 15, 27, 45;
+  --ion-border-color: var(--uw-border);
+  --ion-toolbar-background: var(--uw-blue-deep);
+  --ion-toolbar-color: #ffffff;
+
+  --ion-color-primary: #0b3d91;
+  --ion-color-primary-rgb: 11, 61, 145;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #0a3680;
+  --ion-color-primary-tint: #23509c;
+
+  --ion-color-secondary: #1e6fd9;
+  --ion-color-secondary-rgb: 30, 111, 217;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #1a62bf;
+  --ion-color-secondary-tint: #357ddd;
+
+  --ion-color-success: #1fa37a;
+  --ion-color-success-rgb: 31, 163, 122;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #1b8f6b;
+  --ion-color-success-tint: #35ac87;
+
+  --ion-color-danger: #d64545;
+  --ion-color-danger-rgb: 214, 69, 69;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #bc3d3d;
+  --ion-color-danger-tint: #da5858;
+}
+
+html,
+body {
+  font-family: var(--ion-font-family);
+  color: var(--uw-text);
+}
+
+ion-toast.uw-toast {
+  --border-radius: 14px;
+  --box-shadow: var(--uw-shadow-lg);
+  font-weight: 500;
+}

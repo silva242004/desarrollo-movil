@@ -1,0 +1,73 @@
+.banner {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--uw-error-bg);
+  border: 1px solid rgba(214, 69, 69, 0.3);
+  color: var(--uw-text);
+  box-shadow: var(--uw-shadow);
+}
+
+.icon {
+  flex: none;
+  font-size: 22px;
+  color: var(--uw-error);
+  margin-top: 1px;
+}
+
+.body {
+  flex: 1;
+  min-width: 0;
+  font-size: 14px;
+
+  strong {
+    display: block;
+    color: var(--uw-error);
+    font-weight: 600;
+  }
+
+  p {
+    margin: 2px 0 0;
+    line-height: 1.4;
+  }
+}
+
+.retry {
+  margin-top: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border: none;
+  border-radius: 999px;
+  background: var(--uw-error);
+  color: #fff;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 13px;
+
+  &:disabled {
+    opacity: 0.7;
+  }
+}
+
+.close {
+  flex: none;
+  border: none;
+  background: transparent;
+  color: var(--uw-muted);
+  font-size: 20px;
+  padding: 0;
+}
+
+.spin {
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

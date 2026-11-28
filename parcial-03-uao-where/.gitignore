@@ -1,0 +1,21 @@
+node_modules
+dist
+dist-ssr
+*.local
+*.log
+
+# Claves de Supabase
+.env
+
+# Android / Capacitor
+android/app/build
+android/.gradle
+android/build
+android/.idea
+android/local.properties
+android/app/release
+*.apk
+
+.vscode/*
+.idea
+.DS_Store

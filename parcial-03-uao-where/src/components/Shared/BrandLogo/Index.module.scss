@@ -1,0 +1,66 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  color: var(--uw-blue-deep);
+  letter-spacing: -0.02em;
+
+  strong {
+    font-weight: 700;
+    color: var(--uw-green);
+  }
+}
+
+.pin {
+  path {
+    fill: var(--uw-green);
+  }
+
+  circle {
+    fill: #fff;
+  }
+}
+
+.sm {
+  font-size: 19px;
+
+  .pin {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+.md {
+  font-size: 26px;
+
+  .pin {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+.lg {
+  font-size: 34px;
+
+  .pin {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+.light {
+  color: #fff;
+
+  strong {
+    color: #7fe0bd;
+  }
+
+  .pin path {
+    fill: #7fe0bd;
+  }
+
+  .pin circle {
+    fill: var(--uw-blue-deep);
+  }
+}

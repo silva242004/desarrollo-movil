@@ -1,0 +1,7 @@
+{
+  "name": "uao-where",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
