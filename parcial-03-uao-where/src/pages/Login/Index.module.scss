@@ -1,0 +1,17 @@
+.banner {
+  margin-bottom: 14px;
+  text-align: left;
+  box-shadow: none;
+}
+
+.switch {
+  margin: 18px 0 0;
+  font-size: 14px;
+  color: var(--uw-muted);
+
+  a {
+    color: var(--uw-blue);
+    font-weight: 600;
+    text-decoration: none;
+  }
+}

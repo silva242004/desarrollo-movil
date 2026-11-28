@@ -1,0 +1,14 @@
+import { createClient } from '@supabase/supabase-js';
+
+const url: string = import.meta.env.VITE_SUPABASE_URL ?? '';
+const key: string = import.meta.env.VITE_SUPABASE_ANON_KEY ?? '';
+
+export const isSupabaseConfigured = Boolean(url && key);
+
+export const supabase = createClient(url || 'https://example.supabase.co', key || 'missing-key', {
+  auth: {
+    persistSession: true,
+    autoRefreshToken: true,
+    detectSessionInUrl: false,
+  },
+});

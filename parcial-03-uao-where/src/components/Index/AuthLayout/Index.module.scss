@@ -1,0 +1,56 @@
+.content {
+  --background: var(--uw-gradient);
+}
+
+.wrap {
+  position: relative;
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(24px + env(safe-area-inset-top)) 20px calc(24px + env(safe-area-inset-bottom));
+  overflow: hidden;
+}
+
+.decor {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  top: -160px;
+  right: -140px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.18), transparent 70%);
+  pointer-events: none;
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 28px 22px 22px;
+  box-shadow: 0 24px 60px rgba(8, 30, 70, 0.35);
+  text-align: center;
+}
+
+.tagline {
+  margin: 4px 0 22px;
+  font-size: 13px;
+  color: var(--uw-muted);
+}
+
+.title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--uw-text);
+  text-align: left;
+}
+
+.subtitle {
+  margin: 4px 0 18px;
+  font-size: 14px;
+  color: var(--uw-muted);
+  text-align: left;
+}
