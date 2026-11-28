@@ -7,9 +7,9 @@ UAO Where es una app móvil para reportar hallazgos en el campus de la UAO: obst
 
 ## Capturas
 
-| Login | Nuevo reporte (pasos 2 y 3) |
-|---|---|
-| <img src="docs/capturas/01-login.jpg" width="260"> | <img src="docs/capturas/02-nuevo-reporte.png" width="260"> |
+| Login | Nuevo reporte (pasos 2 y 3) | Mapa con popup de un reporte |
+|---|---|---|
+| <img src="docs/capturas/01-login.jpg" width="240"> | <img src="docs/capturas/02-nuevo-reporte.png" width="240"> | <img src="docs/capturas/03-pantalla-telefono.png" width="240"> |
 
 ## Stack
 
