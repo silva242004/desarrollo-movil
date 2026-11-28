@@ -1,0 +1,80 @@
+/* Clases globales: Leaflet las inyecta fuera de React, no sirven los módulos SCSS. */
+.uw-marker {
+  background: transparent;
+  border: none;
+}
+
+.uw-pin {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  background: var(--pin-color, var(--uw-blue));
+  border: 3px solid #fff;
+  box-shadow: 0 4px 10px rgba(15, 27, 45, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.uw-pin svg {
+  width: 17px;
+  height: 17px;
+  transform: rotate(45deg);
+  fill: #fff;
+}
+
+.uw-here {
+  position: relative;
+  width: 22px;
+  height: 22px;
+}
+
+.uw-here__dot {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: var(--uw-blue);
+  border: 3px solid #fff;
+  box-shadow: 0 2px 8px rgba(30, 111, 217, 0.6);
+  z-index: 2;
+}
+
+.uw-here__pulse {
+  position: absolute;
+  inset: -14px;
+  border-radius: 50%;
+  background: rgba(30, 111, 217, 0.35);
+  animation: uw-pulse 1.8s ease-out infinite;
+  z-index: 1;
+}
+
+@keyframes uw-pulse {
+  0% {
+    transform: scale(0.3);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 16px;
+  box-shadow: var(--uw-shadow-lg);
+  padding: 0;
+  overflow: hidden;
+}
+
+.leaflet-popup-content {
+  margin: 0;
+  width: 240px !important;
+  font-family: var(--ion-font-family);
+}
+
+.leaflet-container {
+  font-family: var(--ion-font-family);
+  background: #e9eef3;
+}

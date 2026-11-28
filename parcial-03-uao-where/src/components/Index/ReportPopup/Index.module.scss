@@ -1,0 +1,73 @@
+.popup {
+  color: var(--uw-text);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  color: #fff;
+  font-size: 15px;
+}
+
+.icon {
+  display: flex;
+
+  svg {
+    width: 18px;
+    height: 18px;
+    fill: #fff;
+  }
+}
+
+.body {
+  padding: 12px 14px 14px;
+}
+
+.desc {
+  margin: 0 0 8px;
+  font-size: 14px;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.date {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 12px;
+  font-size: 12px;
+  color: var(--uw-muted);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+
+  div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 8px 4px;
+    border-radius: 12px;
+    background: var(--uw-bg);
+  }
+
+  ion-icon {
+    font-size: 18px;
+    color: var(--uw-blue);
+  }
+
+  span {
+    margin-top: 2px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  small {
+    font-size: 10px;
+    color: var(--uw-muted);
+  }
+}
